@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 奶油白页面背景，与 Compose 主题中的 CreamBackground 保持一致，避免启动瞬间闪白 -->
+    <color name="cream_background">#FDF7F2</color>
+    <!-- 启动图标背景（柔和粉） -->
+    <color name="launcher_background">#F9DDE4</color>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        使用系统 Material 浅色主题而不引入 AppCompat，界面全部由 Compose 绘制。
+        状态栏/导航栏透明以配合 enableEdgeToEdge() 的沉浸式效果。
+    -->
+    <style name="Theme.MaomaoLedger" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cream_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
